@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../солид/SOLID_Fundamentals/SOLID_Fundamentals.csproj" />
+  <Project Path="ConsoleApp2.csproj" />
+</Solution>
